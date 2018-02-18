@@ -42,7 +42,7 @@ By this time the number of java files are increasing and I am maintaining them a
 
 By now I start testing the application by adding notes. My intent is to use this daily as I work so that I can know/track what I am doing. Inspired from ["set a watch upon your action"](https://www.edhelper.com/poetry/Wishing_by_Ella_Wheeler_Wilcox.htm) from Wilcox's inspiring poem.
 
-So I need not have my notes in the server forever. I can just use if for a day or so and reset things after evaluating my day. So I needed another feature for "delete all notes". This feature is the next commit - [https://github.com/nithinsanjey/sample-servlet/commit/c52625fba6ffa0e96e523ead4cf8edd4eafa7647](https://github.com/nithinsanjey/sample-servlet/commit/c52625fba6ffa0e96e523ead4cf8edd4eafa7647).
+So I need not have my notes in the application forever. I can just use if for a day or so and reset things after evaluating my day. So I needed another feature for "delete all notes". This feature is the next commit - [https://github.com/nithinsanjey/sample-servlet/commit/c52625fba6ffa0e96e523ead4cf8edd4eafa7647](https://github.com/nithinsanjey/sample-servlet/commit/c52625fba6ffa0e96e523ead4cf8edd4eafa7647).
 
 Along with the delete feature I also made the notes to be displayed in a table. I also introduced logic to display the difference in time from the previous task in the table.
 
