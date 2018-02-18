@@ -55,4 +55,4 @@ NotesDelete.java - servlet for deleting the notes processing
 UserNotes.java - To add delete function
 UserNotesDAO.java - To access the database to make our updates, i.e to delete the notes inserted by that user
 
-I think this application is almost complete now. Will wind up tomorrow with some tinkering, maybe. :)
+I think this application is almost complete now. Will wind up tomorrow with some tinkering or bug fixes if any, maybe. :)
