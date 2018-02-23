@@ -18,8 +18,6 @@ The following tables are used in the current master branch
 1. `| PASSWORD | varchar(30) | NO   |     | NULL    |       |`
 1. `+----------+-------------+------+-----+---------+-------+`
 
-***
-
 
 1. `mysql> describe user_notes;`
 1. `+----------+--------------+------+-----+---------+-------+`
