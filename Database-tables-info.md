@@ -1,5 +1,5 @@
 This table is not used in the current master branch - it was dropped when the project evolved. However, this was its structure when used.
-mysql> describe user_tbl;
+1. `mysql> describe user_tbl;`
 1. `+-------+--------------+------+-----+---------+----------------+`
 1. `| Field | Type         | Null | Key | Default | Extra          |`
 1. `+-------+--------------+------+-----+---------+----------------+`
